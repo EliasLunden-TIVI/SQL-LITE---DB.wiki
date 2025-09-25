@@ -1,6 +1,6 @@
 ## With-Letter
 
-* Every Word or value with the corresponding `ASCII` charecter can be checked and chosen.
+* Every Word or value with the corresponding `ASCII` charecter can be chosen:
 
 ```SQL
 SELECT word FROM Words WHERE word LIKE '%A%';
@@ -14,7 +14,7 @@ Words: | Apple | Banana | Melon |
 SELECT word FROM Words WHERE word LIKE '%A%';
 --- Returns | Apple | Banana |
 ```
-* You can strings of specific charecters
+* You can check for strings of specific charecters:
 
 ```SQL
 Words: | Apple | Banana | Melon | Pineapple |
@@ -23,7 +23,7 @@ SELECT word FROM Words WHERE word LIKE '%le%';
 --- Returns | Apple | Pineapple |
 ```
 
-* You can also check for multiple / repeating charecters
+* You can also check for multiple / repeating charecters:
 
 ```SQL
 Words: | Apple | Banana | Melon |
@@ -34,7 +34,7 @@ SELECT word FROM Words WHERE word LIKE '%a%a%';
 
 ## Per-Letter
 
-* A specific `INDEX` of a word can be checked for a specific word or charecter.
+* A specific `INDEX` of a word can be checked for a specific word or charecter:
 
 ```SQL
 SELECT word FROM Words WHERE word LIKE '%_A%';
