@@ -14,6 +14,23 @@ Words: | Apple | Banana | Melon |
 SELECT word FROM Words WHERE word LIKE '%A%';
 --- Returns | Apple | Banana |
 ```
+* You can strings of specific charecters
+
+```SQL
+Words: | Apple | Banana | Melon | Pineapple |
+
+SELECT word FROM Words WHERE word LIKE '%le%';
+--- Returns | Apple | Pineapple |
+```
+
+* You can also check for multiple / repeating charecters
+
+```SQL
+Words: | Apple | Banana | Melon |
+
+SELECT word FROM Words WHERE word LIKE '%a%a%';
+--- Returns | Banana |
+```
 
 ## Per-Letter
 
@@ -29,6 +46,17 @@ SELECT word FROM Words WHERE word LIKE '%_A%';
 ```SQL
 Words: | Apple | Banana | Melon |
 
-SELECT word FROM Words WHERE word LIKE '%A%';
+SELECT word FROM Words WHERE word LIKE '%_A%';
 --- Returns | Banana |
+```
+
+## Arguement
+
+* LIKE can be used as an arguement:
+
+**Example**
+
+```SQL 
+SELECT word FROM Words WHERE word LIKE '%a%a%' AND word NOT LIKE '%a%a%a%';
+--- Returns Words where there are 2 a letters but not 3 a letters.
 ```
