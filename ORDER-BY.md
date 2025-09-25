@@ -1,5 +1,3 @@
-## ORDER BY
-
 ``` SQL SELECT word
 FROM Words
 ORDER BY word ASC
@@ -35,3 +33,5 @@ LIMIT 1 OFFSET 1;
 --- COUNTING STARTS AT 2
 
 ``` 
+
+* Use in scenarios where you have to ignore or limit the amout of values counted / selected.
