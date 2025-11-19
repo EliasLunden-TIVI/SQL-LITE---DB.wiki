@@ -16,7 +16,8 @@ else:
 
 ```
 
-
+> [!NOTE]
+> This page contains information for Database handling with VS code.
 Explanation:
 
 * DB.Execute runs the inputted SQLite code. The output of the operation can be saved to a variable like Hinta.
