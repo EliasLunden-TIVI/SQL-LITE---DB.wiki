@@ -50,6 +50,23 @@ SELECT word FROM Words WHERE word LIKE '%_A%';
 --- Returns | Banana |
 ```
 
+* You can check a specific `Charecter` (I:E the first charecter in a `Cell`)
+
+```SQL
+SELECT word FROM Words WHERE word LIKE 'A%';
+--- Selects all words that start with the letter A
+--- This logic is the same in getting the last letter but in inverse
+```
+
+**Example**
+
+```SQL
+Words: | Apple | Banana | Melon |
+
+SELECT word FROM Words WHERE word LIKE 'A%';
+--- Returns | Apple |
+```
+
 ## Arguement
 
 * LIKE can be used as an arguement:
